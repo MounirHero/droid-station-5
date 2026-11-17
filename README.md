@@ -100,7 +100,7 @@ not captured from a console.
 | Phone | Android | Notes |
 | --- | --- | --- |
 | Honor Magic V3 | 16 (MagicOS 10) | USB and Wi-Fi; TV and Screen modes, sound, icons |
-| Samsung Galaxy Z Fold4 | 15 (One UI 7) | USB; TV and Screen modes; Desktop shows a basic desktop |
+| Samsung Galaxy Z Fold4 | 15 (One UI 7) | USB and Wi-Fi; TV and Screen modes; Desktop shows a basic desktop |
 
 Other phones should work when they accept ADB, but have not been tried.
 
