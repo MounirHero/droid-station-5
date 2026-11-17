@@ -29,7 +29,7 @@ Get the latest build from the [Releases](../../releases) page:
 - `ANDL00000.ffpkg` - the image to mount on the console
 - `DroidStation5-app.zip` - the same app as a plain folder
 
-## What it does
+## How it works
 
 Droid Station 5 connects to an Android phone over **USB or Wi-Fi** and shows
 it on the TV. Nothing is installed on the phone: the console talks to it over
