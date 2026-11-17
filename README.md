@@ -22,13 +22,6 @@
 > edges. The `app/` folder holds the built app as it is packaged; the source
 > code will be published here shortly.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page:
-
-- `ANDL00000.ffpkg` - the image to mount on the console
-- `DroidStation5-app.zip` - the same app as a plain folder
-
 ## How it works
 
 Droid Station 5 connects to an Android phone over **USB or Wi-Fi** and shows
@@ -125,3 +118,10 @@ License, version 3 or later**.
 Not affiliated with Sony Interactive Entertainment or Google. "PlayStation"
 and "PS5" are trademarks of Sony Interactive Entertainment Inc.; "Android" is
 a trademark of Google LLC. Use it with your own phone.
+
+## Download
+
+Get the latest build from the [Releases](../../releases) page:
+
+- `ANDL00000.ffpkg` - the image to mount on the console
+- `DroidStation5-app.zip` - the same app as a plain folder
