@@ -10,12 +10,24 @@
 </p>
 
 <p align="center">
+  <img src="screenshots/banner.jpg" alt="Droid Station 5">
+</p>
+
+<p align="center">
   <img src="screenshots/home-tv.png" alt="Droid Station 5 - TV mode">
 </p>
 
 > **Status: test builds.** The current build is `0.1 test 17`. It is being
 > tested on one console (firmware 4.00) with a handful of phones. Expect rough
-> edges. The source code will be published here shortly.
+> edges. The `app/` folder holds the built app as it is packaged; the source
+> code will be published here shortly.
+
+## Download
+
+Get the latest build from the [Releases](../../releases) page:
+
+- `ANDL00000.ffpkg` - the image to mount on the console
+- `DroidStation5-app.zip` - the same app as a plain folder
 
 ## What it does
 
