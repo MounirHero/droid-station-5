@@ -50,7 +50,7 @@ Three ways to use the phone:
   and recently used apps
 - The **phone's sound plays on the TV** (Android 11 or newer)
 - The pad as a **finger or a mouse**: sticks, touchpad, scrolling
-- An **on-screen keyboard** to type into the phone
+- An **on-screen keyboard** that types into the app open on the TV
 - **Game controls**: put a mark anywhere on the picture and give it a button
   of the pad; place the left stick on the game's stick and the right stick
   where you look around. Saved for each app, and several buttons can be held
