@@ -17,7 +17,7 @@
   <img src="screenshots/home-tv.png" alt="Droid Station 5 - TV mode">
 </p>
 
-> **Status: test builds.** The current build is `0.1 test 28`. It is being
+> **Status: test builds.** The current build is `0.1 test 30`. It is being
 > tested on one console (firmware 4.00) with a handful of phones. Expect rough
 > edges: what is listed under "New, still being tested" has been tried on a PC
 > with a stand-in phone, not yet on a console. The `app/` folder holds the
@@ -69,6 +69,9 @@ Three ways to use the phone:
 - **Phones used before**: the console remembers them and looks for them over
   Wi-Fi by itself; pick one from the list to connect at once
 - **Settings per phone**: favorites, hidden apps, game controls
+- **Settings**: one screen for the app, the phones, the display,
+  notifications, files, and a developer section (log, video numbers, bit
+  rate, frames per second, a test of the console's internet)
 - **Hide apps** you do not want in the lists, and bring them back
 - **Hold Circle** to go back to the main menu; a video that is playing goes
   on in a small window you can move and resize
