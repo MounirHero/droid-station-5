@@ -17,10 +17,11 @@
   <img src="screenshots/home-tv.png" alt="Droid Station 5 - TV mode">
 </p>
 
-> **Status: test builds.** The current build is `0.1 test 17`. It is being
+> **Status: test builds.** The current build is `0.1 test 28`. It is being
 > tested on one console (firmware 4.00) with a handful of phones. Expect rough
-> edges. The `app/` folder holds the built app as it is packaged; the source
-> code will be published here shortly.
+> edges: what is listed under "New, still being tested" has been tried on a PC
+> with a stand-in phone, not yet on a console. The `app/` folder holds the
+> built app as it is packaged; the source code will be published here shortly.
 
 ## How it works
 
@@ -53,6 +54,25 @@ Three ways to use the phone:
   main menu by itself
 - No account and nothing to install on the phone
 
+### New, still being tested
+
+- **Files**: the phone's folders beside the console's, copy either way, and a
+  file menu (copy and paste, move, rename, delete, properties)
+- **Downloads to the console**: what a web browser downloads while it is open
+  on the TV or desktop can be copied or moved to the console by itself
+- **Copy a link, download on the console**: copy a link's address in the
+  phone's browser and the console offers to download the file itself; the
+  phone downloads nothing
+- **Notifications on the TV**: a small plate when one arrives and a panel
+  with all of them (R3). Only the app's name by default; their text only if
+  you turn it on. Apps can be muted
+- **Phones used before**: the console remembers them and looks for them over
+  Wi-Fi by itself; pick one from the list to connect at once
+- **Settings per phone**: favorites, hidden apps, game controls
+- **Hide apps** you do not want in the lists, and bring them back
+- **Hold Circle** to go back to the main menu; a video that is playing goes
+  on in a small window you can move and resize
+
 ## Screenshots
 
 The pictures below are rendered on a PC with demo apps and stand-in icons,
@@ -76,9 +96,9 @@ not captured from a console.
 1. Mount `ANDL00000.ffpkg` on the console and start **Droid Station 5**.
 2. Connect the phone with the cable and accept the "Allow USB debugging?"
    question on the phone (tick "Always allow from this computer").
-3. Pick TV, Screen or Desktop with L1/R1, then an app.
+3. Pick TV, Screen, Desktop or Files with L1/R1, then an app.
 4. OPTIONS opens the quick menu: apps, main menu, pointer, keyboard, game
-   controls, end session.
+   controls, notifications, end session.
 
 ### Game controls
 
@@ -104,6 +124,11 @@ Other phones should work when they accept ADB, but have not been tried.
 - Apps that forbid screen capture (banking, some video services) show black.
 - Over Wi-Fi the picture follows the quality of your network.
 - Game controls are new and have not been tried with many games yet.
+- Wi-Fi has to be turned on again with the cable after the phone restarts.
+- A copied link that needs the phone's sign-in cannot be downloaded by the
+  console.
+- A notification opens its app, not the exact conversation, and hiding it on
+  the TV leaves it on the phone.
 
 ## Credits and license
 
@@ -113,6 +138,9 @@ License, version 3 or later**.
 - [scrcpy](https://github.com/Genymobile/scrcpy) by Genymobile (Apache
   License 2.0): the server that runs on the phone, and the protocol
 - [FFmpeg](https://ffmpeg.org/) (LGPL/GPL): video decoding
+- [curl](https://curl.se/) (curl license) with [OpenSSL](https://www.openssl.org/)
+  (Apache License 2.0): the console's own downloads; Mozilla's list of
+  certificate authorities (MPL 2.0)
 - Space Grotesk and the other fonts, under their own licenses
 
 Not affiliated with Sony Interactive Entertainment or Google. "PlayStation"
