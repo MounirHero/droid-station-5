@@ -90,17 +90,6 @@ These are in the build but I am still working on them:
   phone's browser and the PS5 downloads the file by itself. On a real console
   this is **not working yet**, I am on it.
 
-## Screenshots
-
-Heads up: these pictures are rendered on a PC with demo apps and placeholder
-icons, they are not captures from a console.
-
-| | |
-| --- | --- |
-| ![All apps](screenshots/all-apps.png) All apps | ![Quick menu](screenshots/quick-menu.png) Quick menu |
-| ![Game controls](screenshots/game-controls.png) Game controls editor | ![Keyboard](screenshots/keyboard.png) Keyboard |
-| ![Screen mode](screenshots/screen-mode.png) Screen mode | ![Desktop mode](screenshots/desktop-mode.png) Desktop mode (beta) |
-
 ## What you need
 
 - A PS5 that can run homebrew (I test on firmware 4.00 with kstuff and
