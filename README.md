@@ -5,7 +5,7 @@
 <h1 align="center">Droid Station 5</h1>
 
 <p align="center">
-  Use the apps of your Android phone on a PS5, with the DualSense.<br>
+  Your Android phone, on your PS5, with the DualSense in your hands.<br>
   A PS5 homebrew app by <b>InsideMatrixDEV</b>.
 </p>
 
@@ -17,121 +17,125 @@
   <img src="screenshots/home-tv.png" alt="Droid Station 5 - TV mode">
 </p>
 
-> **Status: test builds.** The current build is `0.1 test 30`. It is being
-> tested on one console (firmware 4.00) with a handful of phones. Expect rough
-> edges: what is listed under "New, still being tested" has been tried on a PC
-> with a stand-in phone, not yet on a console. The `app/` folder holds the
-> built app as it is packaged; the source code will be published here shortly.
+## So, what is this?
 
-## How it works
+I wanted to open the apps of my phone on the big screen without buying
+anything, without casting, and without installing some weird companion app on
+the phone. So I made this.
 
-Droid Station 5 connects to an Android phone over **USB or Wi-Fi** and shows
-it on the TV. Nothing is installed on the phone: the console talks to it over
-ADB and uses the [scrcpy](https://github.com/Genymobile/scrcpy) server, which
-is copied to the phone's temporary folder and removed again.
+You plug your Android phone into the PS5 (or connect it over Wi-Fi), and the
+console shows you all your apps. Pick one and it opens on the TV, full
+screen, and you drive it with the controller. Thats basically it. Nothing
+gets installed on the phone, no account, no cloud in the middle.
 
-Three ways to use the phone:
+It is still a **test build** (`0.1 test 35` right now) and I push new ones
+pretty often, so if you try it today you will probably find something
+different next week. Some things below are rock solid, some are fresh out of
+the oven. I tell you which is which, no surprises.
 
-| Mode | What you get |
-| --- | --- |
-| **TV** | An app opens full screen on the TV, on a display of its own. The phone itself stays free for something else. |
-| **Screen** | The phone's own screen, mirrored. |
-| **Desktop** | The phone's desktop mode, with apps in windows and the pad as a mouse (where the phone supports it). |
+## Three ways to use your phone
 
-## Features
+**TV mode** is the one I use the most. The app opens on a screen of its own
+on the TV, in 1080p, while your phone stays free. You can watch something on
+the TV and keep texting on the phone, they dont get in each others way.
 
-- The list of every app on the phone, with their **real icons**, favorites
-  and recently used apps
-- The **phone's sound plays on the TV** (Android 11 or newer)
-- The pad as a **finger or a mouse**: sticks, touchpad, scrolling
-- An **on-screen keyboard** that types into the app open on the TV
-- **Game controls**: put a mark anywhere on the picture and give it a button
-  of the pad; place the left stick on the game's stick and the right stick
-  where you look around. Saved for each app, and several buttons can be held
-  at once
-- **Go wireless**: connect once with the cable, then carry on over Wi-Fi
-- Circle is Back. When an app is closed with it, the console returns to the
-  main menu by itself
-- No account and nothing to install on the phone
+**Screen mode** is the classic mirror: what you see on the phone, you see on
+the TV.
 
-### New, still being tested
+**Desktop mode (beta)** turns the phone into a little desktop, with apps in
+windows and the controller as a mouse. This one is definetly still beta
+becuase it depends alot on the phone: of the phones I tested it only works on
+**Samsung**. On the Honor Magic V3 it did not work, for now.
 
-- **Files**: the phone's folders beside the console's, copy either way, and a
-  file menu (copy and paste, move, rename, delete, properties)
-- **Downloads to the console**: what a web browser downloads while it is open
-  on the TV or desktop can be copied or moved to the console by itself
-- **Copy a link, download on the console**: copy a link's address in the
-  phone's browser and the console offers to download the file itself; the
-  phone downloads nothing
-- **Notifications on the TV**: a small plate when one arrives and a panel
-  with all of them (R3). Only the app's name by default; their text only if
-  you turn it on. Apps can be muted
-- **Phones used before**: the console remembers them and looks for them over
-  Wi-Fi by itself; pick one from the list to connect at once
-- **Settings per phone**: favorites, hidden apps, game controls
-- **Settings**: one screen for the app, the phones, the display,
-  notifications, files, and a developer section (log, video numbers, bit
-  rate, frames per second, a test of the console's internet)
-- **Hide apps** you do not want in the lists, and bring them back
-- **Hold Circle** to go back to the main menu; a video that is playing goes
-  on in a small window you can move and resize
+## What it can do
+
+- **All your apps, with their real icons.** Favorites, recently used, and
+  you can hide the ones you dont want to see in the list.
+- **The phone's sound comes out of the TV** (Android 11 or newer). And if
+  you want it back on the phone, there is a switch in the quick menu.
+- **The controller is your finger.** Or a mouse pointer, you choose. There
+  is also an on-screen keyboard that types straight into the app.
+- **Game controls.** Open a touch game, put marks on the buttons you see on
+  screen and give each one a button of the controller, sticks included. It
+  is saved for every game. I have not tried it with many games yet, so tell
+  me how it goes.
+- **Go wireless.** Connect with the cable once, then unplug and carry on over
+  Wi-Fi. The console remembers the phones it has seen and looks for them by
+  itself the next time, or you pick one from the list.
+- **Files.** Your phone's folders on one side, the console's on the other.
+  Copy things across in both directions (a USB drive plugged into the console
+  works too), plus copy and paste, move, rename, delete and properties.
+- **Downloads land on the console.** Download something with a browser while
+  it is open on the TV, and the file gets copied over to the console on its
+  own. You can turn this off, or make it move the file instead.
+- **Notifications on the TV.** A small plate shows up when one arrives and
+  there is a panel with all of them. By default you only see which app it is,
+  not the text, so nobody on the couch reads your messages. You can turn the
+  text on, and mute the apps that annoy you.
+- **Every phone keeps its own stuff.** Favorites, hidden apps, game controls
+  and notification choices are saved per phone.
+- **A proper settings screen**, with a developer corner for the curious
+  (session log, video numbers on screen, bit rate, frame rate).
+
+### Fresh, still rough
+
+These are in the build but I am still working on them:
+
+- **A playing video keeps going in a small window** when you go back to the
+  main menu. Only for apps that are actually playing something.
+- **Open the app on the phone and it lets go of the TV.** If an app is on
+  the TV and you open it on the phone itself, the TV side closes and it just
+  continues on the phone.
+- **Copy a link, let the console download it.** The idea: copy a link in the
+  phone's browser and the PS5 downloads the file by itself. On a real console
+  this is **not working yet**, I am on it.
 
 ## Screenshots
 
-The pictures below are rendered on a PC with demo apps and stand-in icons,
-not captured from a console.
+Heads up: these pictures are rendered on a PC with demo apps and placeholder
+icons, they are not captures from a console.
 
 | | |
 | --- | --- |
-| ![All apps](screenshots/all-apps.png) All apps | ![Quick menu](screenshots/quick-menu.png) Quick menu (OPTIONS) |
+| ![All apps](screenshots/all-apps.png) All apps | ![Quick menu](screenshots/quick-menu.png) Quick menu |
 | ![Game controls](screenshots/game-controls.png) Game controls editor | ![Keyboard](screenshots/keyboard.png) Keyboard |
-| ![Screen mode](screenshots/screen-mode.png) Screen mode | ![Desktop mode](screenshots/desktop-mode.png) Desktop mode |
+| ![Screen mode](screenshots/screen-mode.png) Screen mode | ![Desktop mode](screenshots/desktop-mode.png) Desktop mode (beta) |
 
 ## What you need
 
-- A PS5 that can run homebrew apps (tested on firmware 4.00 with kstuff and
+- A PS5 that can run homebrew (I test on firmware 4.00 with kstuff and
   ShadowMount)
 - An Android phone with **USB debugging** turned on (Developer options)
-- A USB cable for the first connection
+- A USB cable, at least for the first time
 
-## How to use it
+## Getting started
 
 1. Mount `ANDL00000.ffpkg` on the console and start **Droid Station 5**.
-2. Connect the phone with the cable and accept the "Allow USB debugging?"
-   question on the phone (tick "Always allow from this computer").
-3. Pick TV, Screen, Desktop or Files with L1/R1, then an app.
-4. OPTIONS opens the quick menu: apps, main menu, pointer, keyboard, game
-   controls, notifications, end session.
-
-### Game controls
-
-1. With the game open in TV mode: OPTIONS, then **Game controls**.
-2. Move the mark with a stick and press the button that should touch there
-   (Cross, Circle, Square, Triangle, L1, R1, L2, R2, the four arrows).
-3. Press L3 to place the left stick (move), R3 for the right stick (look).
-4. Touchpad click removes the nearest mark. OPTIONS saves, and you play.
+2. Plug the phone in and say yes to "Allow USB debugging?" on the phone
+   (tick "Always allow from this computer" so it does not ask again).
+3. Pick a mode, pick an app. The buttons are always shown on screen, so you
+   will find your way around.
 
 ## Tested with
 
-| Phone | Android | Notes |
+| Phone | Android | How it went |
 | --- | --- | --- |
-| Honor Magic V3 | 16 (MagicOS 10) | USB and Wi-Fi; TV and Screen modes, sound, icons |
-| Samsung Galaxy Z Fold4 | 15 (One UI 7) | USB and Wi-Fi; TV and Screen modes; Desktop shows a basic desktop |
+| Samsung Galaxy Z Fold4 | 15 (One UI 7) | USB and Wi-Fi. TV, Screen and Desktop mode |
+| Honor Magic V3 | 16 (MagicOS 10) | USB and Wi-Fi. TV and Screen mode, sound, icons, files, notifications. Desktop mode does not work |
 
-Other phones should work when they accept ADB, but have not been tried.
+Other phones should work as long as they accept ADB, I just have not had
+them in my hands. If you try one, let me know.
 
-## Known limits
+## Good to know
 
-- Desktop mode depends on the phone: some show only a wallpaper. The app's
-  own list of apps (Triangle) works over it, and falls back to TV mode.
-- Apps that forbid screen capture (banking, some video services) show black.
-- Over Wi-Fi the picture follows the quality of your network.
-- Game controls are new and have not been tried with many games yet.
-- Wi-Fi has to be turned on again with the cable after the phone restarts.
-- A copied link that needs the phone's sign-in cannot be downloaded by the
-  console.
-- A notification opens its app, not the exact conversation, and hiding it on
-  the TV leaves it on the phone.
+- Apps that block screen capture (banking apps, some video services) show a
+  black picture. Nothing I can do about that.
+- Over Wi-Fi the picture is as good as your network is.
+- After the phone restarts, Wi-Fi needs the cable once again.
+- A notification opens its app, not the exact chat. Hiding it on the TV does
+  not remove it from the phone.
+- The `app/` folder here is the built app, as it is packaged. The source
+  code is coming.
 
 ## Credits and license
 
@@ -139,7 +143,9 @@ Droid Station 5 is free software, released under the **GNU General Public
 License, version 3 or later**.
 
 - [scrcpy](https://github.com/Genymobile/scrcpy) by Genymobile (Apache
-  License 2.0): the server that runs on the phone, and the protocol
+  License 2.0): the small server that runs on the phone while you use it (it
+  is copied to the phone's temporary folder and removed again), and the
+  protocol
 - [FFmpeg](https://ffmpeg.org/) (LGPL/GPL): video decoding
 - [curl](https://curl.se/) (curl license) with [OpenSSL](https://www.openssl.org/)
   (Apache License 2.0): the console's own downloads; Mozilla's list of
@@ -152,7 +158,9 @@ a trademark of Google LLC. Use it with your own phone.
 
 ## Download
 
-Get the latest build from the [Releases](../../releases) page:
+Grab the latest build from the [Releases](../../releases) page:
 
 - `ANDL00000.ffpkg` - the image to mount on the console
 - `DroidStation5-app.zip` - the same app as a plain folder
+
+New builds come out often, so check back.
