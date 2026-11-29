@@ -13,10 +13,6 @@
   <img src="screenshots/banner.jpg" alt="Droid Station 5">
 </p>
 
-<p align="center">
-  <img src="screenshots/home-tv.png" alt="Droid Station 5 - TV mode">
-</p>
-
 ## So, what is this?
 
 I wanted to open the apps of my phone on the big screen without buying
