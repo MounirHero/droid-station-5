@@ -119,8 +119,7 @@ them in my hands. If you try one, let me know.
 - After the phone restarts, Wi-Fi needs the cable once again.
 - A notification opens its app, not the exact chat. Hiding it on the TV does
   not remove it from the phone.
-- The `app/` folder here is the built app, as it is packaged. The source
-  code is coming.
+- The `app/` folder here is the built app, as it is packaged.
 
 ## Credits and license
 
