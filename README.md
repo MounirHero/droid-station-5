@@ -121,10 +121,29 @@ them in my hands. If you try one, let me know.
   not remove it from the phone.
 - The `app/` folder here is the built app, as it is packaged.
 
+## Something not working?
+
+Open an [issue](../../issues), I read all of them. It helps alot if you tell
+me:
+
+- which phone and which Android version
+- your console firmware
+- which build you are on (the one in the release name, like `0.1 test 35`)
+- what you did, and what happened instead
+
+Even better if you attach the log. In the app go to **Settings > Developer >
+Save the log to Files**. It ends up in **Files > Console > Logs**, and from
+there you can copy it to a USB drive or to your phone.
+
+The log does not contain the text you copy, the text of your notifications or
+your phone's serial number. It does have the names of the apps you opened,
+your phone model and your home network addresses in it, so give it a quick
+look before you post it.
+
 ## Credits and license
 
 Droid Station 5 is free software, released under the **GNU General Public
-License, version 3 or later**.
+License, version 3 or later** (see [LICENSE](LICENSE)).
 
 - [scrcpy](https://github.com/Genymobile/scrcpy) by Genymobile (Apache
   License 2.0): the small server that runs on the phone while you use it (it
