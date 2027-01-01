@@ -102,8 +102,8 @@ These are in the build but I am still working on them:
   continues on the phone.
 - **Copy a link, let the console download it.** Copy a link in the phone's
   browser and the PS5 downloads the file by itself. Until now every download
-  stopped at the secure connection, and that is fixed in this build. I still
-  want to see more real downloads go through, so try it and tell me.
+  stopped at the secure connection, and that is fixed in this build. Now it
+  needs real downloads to prove it, so try it and tell me.
 
 ## What you need
 
